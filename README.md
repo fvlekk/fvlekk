@@ -26,7 +26,7 @@ Le métier Jacquard tissait déjà ses motifs à partir de cartes perforées : d
 </p>
 
 <p align="center">
-<a href="https://github.com/fvlekk/master-cssd/tree/tp-accidents/data-science/tp-accidents"><img src="assets/fr/acc.svg" width="410" alt="Accidents 2024 : estimer la gravité d'un accident"></a>
+<a href="https://github.com/fvlekk/master-cssd/tree/main/data-science/tp-accidents"><img src="assets/fr/acc.svg" width="410" alt="Accidents 2024 : estimer la gravité d'un accident"></a>
 <a href="https://github.com/fvlekk/itineraire-perpignan"><img src="assets/fr/bus.svg" width="410" alt="Itinéraires : le trajet en bus avec le moins de changements"></a>
 </p>
 
@@ -122,7 +122,7 @@ Sur 54 402 accidents en données ouvertes, le modèle détecte 82 % des accident
 
 <img src="assets/captures/accidents-regions.png" width="560" alt="Rappel et précision du modèle par région">
 
-`Python` `scikit-learn` `PySpark` | [Voir le travail](https://github.com/fvlekk/master-cssd/tree/tp-accidents/data-science/tp-accidents)
+`Python` `scikit-learn` `PySpark` | [Voir le travail](https://github.com/fvlekk/master-cssd/tree/main/data-science/tp-accidents)
 
 </details>
 

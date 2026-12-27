@@ -26,7 +26,7 @@ The Jacquard loom already wove its patterns from punched cards: code, long befor
 </p>
 
 <p align="center">
-<a href="https://github.com/fvlekk/master-cssd/tree/tp-accidents/data-science/tp-accidents"><img src="assets/en/acc.svg" width="410" alt="Accidents 2024: judging the severity of an accident"></a>
+<a href="https://github.com/fvlekk/master-cssd/tree/main/data-science/tp-accidents"><img src="assets/en/acc.svg" width="410" alt="Accidents 2024: judging the severity of an accident"></a>
 <a href="https://github.com/fvlekk/itineraire-perpignan"><img src="assets/en/bus.svg" width="410" alt="Perpignan routes: the bus trip with the fewest changes"></a>
 </p>
 
@@ -122,7 +122,7 @@ On 54,402 accidents from open data, the model detects 82% of severe accidents in
 
 <img src="assets/captures/accidents-regions.png" width="560" alt="Recall and precision of the model by region">
 
-`Python` `scikit-learn` `PySpark` | [See the work](https://github.com/fvlekk/master-cssd/tree/tp-accidents/data-science/tp-accidents)
+`Python` `scikit-learn` `PySpark` | [See the work](https://github.com/fvlekk/master-cssd/tree/main/data-science/tp-accidents)
 
 </details>
 
